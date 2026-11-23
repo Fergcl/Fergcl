@@ -10,7 +10,7 @@ Antes de dar el salto a IT trabajé **más de siete años en empresas digitales 
 
 Me gusta construir cosas que se usan de verdad: una app Android para tablets, un asistente de IA autoalojado con Docker y la web de un estudio de música.
 
-🔎 **Busco prácticas (FCT) o mi primer puesto junior** en desarrollo web, sistemas o DevOps.
+🔎 **Busco prácticas (FCT) o mi primer puesto junior** en desarrollo web.
 <!-- Añade aquí tu disponibilidad, p. ej.: 📍 Madrid · presencial, híbrido o remoto · disponible desde [fecha] -->
 
 ## Tecnologías
