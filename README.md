@@ -18,11 +18,13 @@ Me gusta construir cosas que se usan de verdad: una app Android para tablets, un
 - **Desarrollo**  
   ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
   ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+  ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
   ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
   ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
   ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
   ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
   ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+  ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
   ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
   ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
@@ -46,7 +48,8 @@ Me gusta construir cosas que se usan de verdad: una app Android para tablets, un
 - **Cloud**  
   [![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)](https://www.credly.com/badges/0158eb68-2516-49c7-a6ca-70ef871478e0/public_url)
 
-- **IA**  
+- **IA**
+  ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white))
   ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
   ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
   ![OpenClaw](https://img.shields.io/badge/OpenClaw-E8452C?style=for-the-badge&logoColor=white)
@@ -61,7 +64,9 @@ Me gusta construir cosas que se usan de verdad: una app Android para tablets, un
 ## Proyectos destacados
 
 <!-- Cuando tengas un proyecto de C#/.NET del curso de Tajamar, ponlo el primero aquí -->
-
+- **[Spa Relax Center](https://github.com/Fergcl/SpaCenter)** → Aplicación web de gestión de reservas para un centro spa, desarrollada en el curso Full Stack de Tajamar. Permite gestionar clientes, experiencias y reservas (CRUD), buscar reservas por cliente y consultar la disponibilidad según el aforo de cada experiencia. Incluye inicio de sesión con control de acceso por roles. Arquitectura MVC con capa de repositorios y ADO.NET con consultas parametrizadas.  
+  `C#` · `ASP.NET Core MVC` · `.NET 10` · `SQL Server` · `ADO.NET` · `Bootstrap`
+  
 - **[OpenClaw en Docker con NVIDIA](https://github.com/Fergcl/OpenClaw-Docker-Nvidia)** → Asistente de IA autoalojado con OpenClaw, Docker y la API de NVIDIA, con coste 0 €. Incluye un [manual completo de instalación y administración](https://github.com/Fergcl/OpenClaw-Docker-Nvidia/blob/main/docs/OpenClaw-Manual-Fernando_Garcia_del_Castillo_Lopez.pdf).  
   `Docker` · `Linux` · `NVIDIA API` · `IA`
 
