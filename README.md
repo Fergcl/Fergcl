@@ -2,7 +2,7 @@
  
 **Desarrollador Full Stack .NET Junior** · C# · ASP.NET Core · SQL Server · Madrid
  
-Técnico Superior en Desarrollo de Aplicaciones Web (iLERNA) y alumno del programa Full Stack con C# y .NET de Tajamar. Antes trabajé más de siete años en operaciones de empresas de automoción (Clicars, Euromaster, Clidrive): tramité más de 200 órdenes diarias en el flujo de autorizaciones entre talleres y compañías de renting, y desarrollé un script en JavaScript para extraer métricas de precio de mercado. Conozco esos procesos desde dentro y ahora construyo el software que los resuelve.
+Técnico Superior en Desarrollo de Aplicaciones Web (iLERNA) y alumno del programa Full Stack con C# y .NET de Tajamar. Antes trabajé más de siete años en operaciones de empresas de automoción (Clicars, Euromaster, Clidrive): tramité más de 200 órdenes diarias en el flujo de autorizaciones entre talleres y compañías de renting y fui el experto de proceso en su automatización con un bot, y desarrollé un script en JavaScript para extraer métricas de precio de mercado. Conozco esos procesos desde dentro y ahora construyo el software que los resuelve.
  
 🔎 **Busco prácticas FCT** (disponible de inmediato por las mañanas, con convenio de iLERNA) **o mi primer empleo como desarrollador .NET.**
 
@@ -22,15 +22,17 @@ Técnico Superior en Desarrollo de Aplicaciones Web (iLERNA) y alumno del progra
 
 ## Proyectos
  
-- **Tra(s)tos**, proyecto final del DAW · PHP, MariaDB, JavaScript, Bootstrap
+## Proyectos
+
+- **Tra(s)tos**, proyecto final del DAW · PHP, MariaDB, JavaScript, Bootstrap<br>
   Gestor de compras y ventas de segunda mano: calcula beneficio y fin de garantía y muestra un panel anual frente a los umbrales fiscales de la DAC7. MVC propio sin framework (Router propio, PDO con consultas preparadas), validación en cliente y servidor, protección frente a XSS e inyección SQL; 64 pruebas funcionales superadas. *Repositorio público a partir de 02/2027.*
-- **[Spa Relax Center](https://github.com/Fergcl/SpaCenter)** · C#, ASP.NET Core MVC, Entity Framework Core
+- **[SpaCenter](https://github.com/Fergcl/SpaCenter)** · C#, ASP.NET Core MVC, Entity Framework Core<br>
   Ejercicio del curso de Tajamar para reservar servicios de un spa.
-- **[OpenClaw en Docker con NVIDIA](https://github.com/Fergcl/OpenClaw-Docker-Nvidia)** · OpenClaw, Docker, API de NVIDIA
+- **[OpenClaw en Docker con NVIDIA](https://github.com/Fergcl/OpenClaw-Docker-Nvidia)** · OpenClaw, Docker, API de NVIDIA<br>
   Asistente de IA autoalojado, desplegado en contenedores, con manual de instalación y administración.
-- **[Trazo](https://github.com/Fergcl/Trazo)** · Kotlin, desarrollada con IA
+- **[Trazo](https://github.com/Fergcl/Trazo)** · Kotlin, desarrollada con IA<br>
   App de notas para Android 11+ con rechazo de palma por software.
-- **[Quasar Music](https://quasarmusik.github.io)** · HTML, CSS
+- **[Quasar Music](https://quasarmusik.github.io)** · HTML, CSS<br>
   Web de un estudio de música publicada con GitHub Pages.
 
 
@@ -39,9 +41,9 @@ Técnico Superior en Desarrollo de Aplicaciones Web (iLERNA) y alumno del progra
 | Certificación / formación | Centro | Credencial |
 |---|---|---|
 | **Cisco CCNA v7** (500 h) | Tajamar | [Ver credencial](https://www.credly.com/badges/1b772023-4a6b-4ab7-82e7-1e8b26d0cbe5/public_url) |
-| **Microsoft Certified: Azure Fundamentals AZ-900** (100 h) | Tajamar | [Ver credencial](https://www.credly.com/badges/0158eb68-2516-49c7-a6ca-70ef871478e0/public_url) |
+| **Microsoft Certified: Azure Fundamentals AZ-900** (curso de 100 h) | Tajamar | [Ver credencial](https://www.credly.com/badges/0158eb68-2516-49c7-a6ca-70ef871478e0/public_url) |
 | **Google IT Support Professional Certificate** | Coursera | [Ver credencial](https://coursera.org/share/6d4cf1182103a201740a9f27a12e7cd8) |
-| **Formación LPIC-1 — Administración de Sistemas Linux** (100 h) | CFTIC Getafe — CRN en TIC | — |
+| **Formación LPIC-1 — Administración de Sistemas Linux** (curso de 100 h) | CFTIC Getafe — CRN en TIC | — |
 | **Claude Code in Action** | Anthropic Academy | [Ver credencial](https://verify.skilljar.com/c/phq9zouhxbxv) |
 | **Claude Code 101** | Anthropic Academy | [Ver credencial](https://verify.skilljar.com/c/cuvnii7qeedp) |
 | **Claude 101** | Anthropic Academy | [Ver credencial](https://verify.skilljar.com/c/u4inczw2p4x5) |
