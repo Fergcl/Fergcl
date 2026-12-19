@@ -48,8 +48,8 @@ Me gusta construir cosas que se usan de verdad: una app Android para tablets, un
 - **Cloud**  
   [![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)](https://www.credly.com/badges/0158eb68-2516-49c7-a6ca-70ef871478e0/public_url)
 
-- **IA**
-  ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white))
+- **IA**  
+  ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
   ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
   ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
   ![OpenClaw](https://img.shields.io/badge/OpenClaw-E8452C?style=for-the-badge&logoColor=white)
