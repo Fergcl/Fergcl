@@ -1,80 +1,38 @@
-## Hola, soy Fernando 👋
+# Hola, soy Fernando
+ 
+**Desarrollador Full Stack .NET Junior** · C# · ASP.NET Core · SQL Server · Madrid
+ 
+Técnico Superior en Desarrollo de Aplicaciones Web (iLERNA) y alumno del programa Full Stack con C# y .NET de Tajamar. Antes trabajé más de siete años en operaciones de empresas de automoción (Clicars, Euromaster, Clidrive): tramité más de 200 órdenes diarias en el flujo de autorizaciones entre talleres y compañías de renting, y desarrollé un script en JavaScript para extraer métricas de precio de mercado. Conozco esos procesos desde dentro y ahora construyo el software que los resuelve.
+ 
+🔎 **Busco prácticas FCT** (disponible de inmediato por las mañanas, con convenio de iLERNA) **o mi primer empleo como desarrollador .NET.**
 
-**Junior Web Developer · DAW · C#/.NET · Linux · Azure · CCNA**
-
-Antes de dar el salto a IT trabajé **más de siete años en empresas digitales del sector automoción**, donde empecé a resolver problemas con tecnología:
-
-- **Automaticé** la captación de leads de compra y generé informes y scripts **con IA** (Clidrive).
-- **Diseñé desde cero el proceso de un nuevo canal de negocio** C2C, con reportes y mejora continua.
-- Gestioné **más de 200 tramitaciones diarias** en plataformas como Siebel y GT Estimate (Euromaster).
-
-Me gusta construir cosas que se usan de verdad: una app Android para tablets, un asistente de IA autoalojado con Docker y la web de un estudio de música.
-
-🔎 **Busco prácticas (FCT) o mi primer puesto junior** en desarrollo web.
-<!-- Añade aquí tu disponibilidad, p. ej.: 📍 Madrid · presencial, híbrido o remoto · disponible desde [fecha] -->
 
 ## Tecnologías
 
-- **Desarrollo**  
-  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-  ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-  ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-  ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-  ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-  ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-  ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-  ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+| Área | Tecnologías |
+| --- | --- |
+| Usadas en proyectos | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white) ![SQL](https://img.shields.io/badge/SQL%20(MariaDB%2FMySQL)-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
+| .NET (Tajamar, en curso) | ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![ADO.NET](https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![Microsoft SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white) ![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white) |
+| Frontend (Tajamar, en curso) | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white) |
+| Vistos en el DAW | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) |
+| IA aplicada al desarrollo | ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![OpenClaw](https://img.shields.io/badge/OpenClaw-E8452C?style=for-the-badge&logoColor=white) ![Ollama](https://img.shields.io/badge/LLM%20locales%20(Ollama)-000000?style=for-the-badge&logo=ollama&logoColor=white) |
+| Sistemas y cloud | ![Linux](https://img.shields.io/badge/Linux%20(LPIC--1)-FCC624?style=for-the-badge&logo=linux&logoColor=black) [![Cisco CCNA](https://img.shields.io/badge/Cisco%20CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/1b772023-4a6b-4ab7-82e7-1e8b26d0cbe5/public_url) [![Microsoft Azure](https://img.shields.io/badge/Azure%20(AZ--900)-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)](https://www.credly.com/badges/0158eb68-2516-49c7-a6ca-70ef871478e0/public_url) |
+| Metodologías | ![Kanban](https://img.shields.io/badge/Kanban%20(GitHub%20Projects)-181717?style=for-the-badge&logo=github&logoColor=white) ![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logoColor=white) |
 
-- **Bases de datos**  
-  ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-  ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-  ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 
-- **Sistemas**  
-  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-  ![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-  ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-  ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-  ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+## Proyectos
+ 
+- **Tra(s)tos**, proyecto final del DAW · PHP, MariaDB, JavaScript, Bootstrap
+  Gestor de compras y ventas de segunda mano: calcula beneficio y fin de garantía y muestra un panel anual frente a los umbrales fiscales de la DAC7. MVC propio sin framework (Router propio, PDO con consultas preparadas), validación en cliente y servidor, protección frente a XSS e inyección SQL; 64 pruebas funcionales superadas. *Repositorio público a partir de 02/2027.*
+- **[Spa Relax Center](https://github.com/Fergcl/SpaCenter)** · C#, ASP.NET Core MVC, Entity Framework Core
+  Ejercicio del curso de Tajamar para reservar servicios de un spa.
+- **[OpenClaw en Docker con NVIDIA](https://github.com/Fergcl/OpenClaw-Docker-Nvidia)** · OpenClaw, Docker, API de NVIDIA
+  Asistente de IA autoalojado, desplegado en contenedores, con manual de instalación y administración.
+- **[Trazo](https://github.com/Fergcl/Trazo)** · Kotlin, desarrollada con IA
+  App de notas para Android 11+ con rechazo de palma por software.
+- **[Quasar Music](https://quasarmusik.github.io)** · HTML, CSS
+  Web de un estudio de música publicada con GitHub Pages.
 
-- **Redes**  
-  [![Cisco CCNA](https://img.shields.io/badge/Cisco%20CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/1b772023-4a6b-4ab7-82e7-1e8b26d0cbe5/public_url)
-
-- **Cloud**  
-  [![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)](https://www.credly.com/badges/0158eb68-2516-49c7-a6ca-70ef871478e0/public_url)
-
-- **IA**  
-  ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
-  ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-  ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-  ![OpenClaw](https://img.shields.io/badge/OpenClaw-E8452C?style=for-the-badge&logoColor=white)
-  ![Ollama](https://img.shields.io/badge/ollama-%23000000.svg?style=for-the-badge&logo=ollama&logoColor=white)
-
-## En qué estoy centrado ahora mismo
-
-- 🎓 Finalizando el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)**. En búsqueda de prácticas.
-- 💻 Realizando un **curso Full Stack con C#/.NET** en Tajamar.
-- 🤖 Formándome en **IA aplicada al desarrollo** (Anthropic Academy, documentación y proyectos propios).
-
-## Proyectos destacados
-
-<!-- Cuando tengas un proyecto de C#/.NET del curso de Tajamar, ponlo el primero aquí -->
-- **[Spa Relax Center](https://github.com/Fergcl/SpaCenter)** → Aplicación web de gestión de reservas para un centro spa, desarrollada en el curso Full Stack de Tajamar. Permite gestionar clientes, experiencias y reservas (CRUD), buscar reservas por cliente y consultar la disponibilidad según el aforo de cada experiencia. Incluye inicio de sesión con control de acceso por roles. Arquitectura MVC con capa de repositorios y ADO.NET con consultas parametrizadas.  
-  `C#` · `ASP.NET Core MVC` · `.NET 10` · `SQL Server` · `ADO.NET` · `Bootstrap`
-  
-- **[OpenClaw en Docker con NVIDIA](https://github.com/Fergcl/OpenClaw-Docker-Nvidia)** → Asistente de IA autoalojado con OpenClaw, Docker y la API de NVIDIA, con coste 0 €. Incluye un [manual completo de instalación y administración](https://github.com/Fergcl/OpenClaw-Docker-Nvidia/blob/main/docs/OpenClaw-Manual-Fernando_Garcia_del_Castillo_Lopez.pdf).  
-  `Docker` · `Linux` · `NVIDIA API` · `IA`
-
-- **[Trazo](https://github.com/Fergcl/Trazo)** → App de notas para tablets Android 11+, con rechazo de palma por software para lápices pasivos y diagnóstico táctil. Desarrollo asistido por IA.  
-  `Kotlin` · `Android`
-
-- **[Quasar Music](https://quasarmusik.github.io)** ([código](https://github.com/quasarmusik/quasarmusik.github.io)) → Web de nuestro estudio de música, orientada a captar clientes con llamadas a la acción. Desarrollo asistido por IA.  
-  `HTML` · `CSS` · `JavaScript` · `GitHub Pages`
 
 ## Certificaciones y formación TI
 
@@ -88,7 +46,7 @@ Me gusta construir cosas que se usan de verdad: una app Android para tablets, un
 | **Claude Code 101** | Anthropic Academy | [Ver credencial](https://verify.skilljar.com/c/cuvnii7qeedp) |
 | **Claude 101** | Anthropic Academy | [Ver credencial](https://verify.skilljar.com/c/u4inczw2p4x5) |
 
+
 ## Contacto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernandogarciadelcastillolopez/)
-
+ 
+[LinkedIn](https://www.linkedin.com/in/fernandogarciadelcastillolopez) · fernandogcl94@gmail.com · Inglés B2
